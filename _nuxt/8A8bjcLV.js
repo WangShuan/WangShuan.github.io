@@ -1,1 +1,0 @@
-import{a as e}from"#entry";var t=()=>e(`mouse-text`,()=>``);export{t};
